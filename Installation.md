@@ -23,12 +23,12 @@ Once you have all the requirements, you can safely install **PyEducate** using t
     pip install -r requirements.txt
 
 ##### 3. Run the server:
-    python ./server/server.py
+    python server.py
 
 ##### 4. Run the lesson editor:
-    python ./server/lesson-editor.py
+    python lesson-editor.py
 
 ##### 5. Run the client:
-    python ./client/client.py
+    python client.py
 
 Thank you for installing **PyEducate**!
