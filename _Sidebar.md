@@ -1,6 +1,7 @@
 ### Introduction
 - [Installation](Installation)
 - [Getting Started](Getting_Started)
+- [Demos](Demos)
 - [Roadmap](Roadmap)
 
 ---
