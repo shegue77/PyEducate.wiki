@@ -4,8 +4,8 @@ Before installing **PyEducate**, please make sure to follow the requirements.
 
 
 ### ✅ Requirements
-- Python 3.9+
-- 💻 Windows Device
+- Python 3.9.2+
+- 💻 Windows OS (Cross-Platform has not been tested yet but is likely to work)
 
 Once you have all the requirements, you can safely install **PyEducate** using the steps below.
 
@@ -32,3 +32,5 @@ Once you have all the requirements, you can safely install **PyEducate** using t
     python client.py
 
 Thank you for installing **PyEducate**!
+
+**← Previous:** [How It Works](How-It-Works) | **Next →** [Packaging](Packaging)
