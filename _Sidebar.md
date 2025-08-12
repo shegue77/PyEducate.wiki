@@ -1,15 +1,15 @@
 ### Introduction
 - [Installation](Installation)
-- [Getting Started](Getting_Started)
-- [Demos](Demos)
+- [Getting Started](Getting-Started)
+- [Demos](Screenshots)
 - [Roadmap](Roadmap)
 
 ---
 
 ### Documentation
-- [User Manual](User_Manual)
+- [User Manual](User-Manual)
 - [FAQ](FAQ)
-- [License](https://github.com/shegue77/PyEducate/blob/main/LICENSE)
+- [License](License)
 
 ---
 
