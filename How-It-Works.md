@@ -26,3 +26,5 @@ PyEducate follows a simple **Host-Server-Client** model that makes lesson delive
 You create lessons on the host machine → the server program manages and serves them → clients connect to receive lessons instantly and interactively.
 
 ---
+
+**← Previous:** [Features](Features) | **Next →** [Installation](Installation)
