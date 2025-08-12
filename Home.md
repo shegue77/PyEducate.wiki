@@ -92,4 +92,5 @@ If you have questions or issues:
 
 ---
 
+**Next →** [Features](Features)
 Thanks for visiting the PyEducate wiki!
