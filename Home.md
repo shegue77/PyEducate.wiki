@@ -16,9 +16,9 @@ Here are some sections you may find useful.
 - **[How It Works](How-It-Works)**
 - **[Installation](Installation)**
 - **[Packaging](Packaging)**
-- **[Contributing](https://github.com/shegue77/PyEducate/blob/main/docs/CONTRIBUTING.md)**
-- **[Demos & Screenshots](Demos)**
-- **[License](https://github.com/shegue77/PyEducate/blob/main/LICENSE)**
+- **[Contributing](Contributing)**
+- **[Demos & Screenshots](Screenshots)**
+- **[License](License)**
 
 ---
 
