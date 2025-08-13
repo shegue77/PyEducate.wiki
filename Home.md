@@ -18,7 +18,7 @@ Here are some sections you may find useful.
 - **[Packaging](Packaging)**
 - **[Contributing](Contributing)**
 - **[Demos & Screenshots](Screenshots)**
-- **[License](License)**
+- **[Roadmap](Roadmap)**
 
 ---
 
