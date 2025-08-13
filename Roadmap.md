@@ -6,4 +6,4 @@ The roadmap is maintained in the main repository to keep the Wiki clean from fre
 
 ---
 
-**← Previous:** [Demos & Screenshots](Screenshots) | **Next →** [License](License)
+**← Previous:** [Demos & Screenshots](Screenshots) | **Next →** [FAQ](FAQ)
