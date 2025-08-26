@@ -15,21 +15,31 @@ Once you have all the requirements, you can safely install **PyEducate** using t
 
 ##### OR
 
-##### 1. Download or clone the repo:
-    git clone https://github.com/shegue77/PyEducate.git
-    cd PyEducate
+```bash
+# Clone the repo
+git clone https://github.com/shegue77/PyEducate.git
+cd PyEducate
 
-##### 2. Install dependencies:
-    pip install -r requirements.txt
+# Install dependencies
+pip install -r requirements.txt
+```
 
-##### 3. Run the server:
-    python server.py
+```bash
+# Run server & editor
+python server.py
+```
 
-##### 4. Run the lesson editor:
-    python lesson-editor.py
+```bash
+# Run server CLI
+python server-cli.py
+```
 
-##### 5. Run the client:
-    python client.py
+```bash
+# Run client
+python client.py
+```
+
+---
 
 Thank you for installing **PyEducate**!
 
