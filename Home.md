@@ -2,6 +2,8 @@
 
 Welcome! This wiki contains detailed documentation and resources to help you get the most out of **PyEducate**.
 
+**DEPRECATED WIKI, SEE LATEST WIKI [HERE](https://shegue77.github.io/PyEducate/)**
+
 ---
 
 
@@ -10,6 +12,8 @@ Welcome! This wiki contains detailed documentation and resources to help you get
 > **⚠️ Important Notice:**  
 > This page is a **work in progress** and may contain incomplete or inaccurate information.  
 > Content is being actively developed and updated.
+> 
+> **DEPRECATED WIKI, SEE LATEST WIKI [HERE](https://shegue77.github.io/PyEducate/)**
 
 Here are some sections you may find useful.
 - **[Features](Features)**
